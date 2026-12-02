@@ -1,4 +1,3 @@
-
 import {
   ActivityIndicator,
   KeyboardAvoidingView,
@@ -212,6 +211,7 @@ export default function AIScreen() {
     const actionPlan =
       item.response?.data
         ?.action_plan;
+
     console.log(
       "ACTION PLAN BEFORE EXECUTE:",
       JSON.stringify(
@@ -220,6 +220,7 @@ export default function AIScreen() {
         2
       )
     );
+
     if (!actionPlan) {
       return;
     }
